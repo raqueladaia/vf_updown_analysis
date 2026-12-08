@@ -49,6 +49,7 @@ A GUI and CLI tool for computing 50% withdrawal thresholds from von Frey up-down
 - [Troubleshooting](#troubleshooting)
 - [Citation](#citation)
   - [Methodological references](#methodological-references)
+- [Disclosures](#disclosures)
 - [License](#license)
 
 ## Species and calculation choices
@@ -668,6 +669,14 @@ for how each source relates to this tool and which methods are implemented.
 - Ding, X., et al. (2018). BDNF contributes to the neonatal incision-induced facilitation of spinal long-term potentiation and the exacerbation of incisional pain in adult rats. *Neuropharmacology*, 137, 114–132. [DOI / publisher](https://doi.org/10.1016/j.neuropharm.2018.04.032) · [Institution-hosted full text](https://nri.bjmu.edu.cn/docs/2020-08/4bb5d5f639024eb8abe3147429f2ee39.pdf).
 
 - NIH/NINDS Preclinical Screening Platform for Pain. *Rat hind paw mechanical allodynia behavior (von Frey filaments) method*. [Full protocol](https://pspp.ninds.nih.gov/TestDescription/TestPWT).
+
+## Disclosures
+
+Parts of this codebase were written with the help of AI coding assistants
+(Anthropic's Claude and OpenAI's Codex). The scientific design, the choice of
+methods, validation against reference calculations, and the final review of all
+code are the author's own. The author takes full responsibility for the
+software and its outputs.
 
 ## License
 
